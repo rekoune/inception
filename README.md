@@ -47,7 +47,7 @@ This project creates a small infrastructure composed of different services under
 
 1. **Clone the repository:**
    ```bash
-   git clone <repository-url>
+   git clone git@github.com:rekoune/inception.git
    cd inception
    ```
 
